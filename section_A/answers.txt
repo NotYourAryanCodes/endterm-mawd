@@ -1,0 +1,59 @@
+a1
+ans b
+
+a2
+ans c
+
+a3
+ans b
+
+a4
+ans c
+
+a5
+ans b
+
+a6
+ans c
+
+a7
+ans d
+
+a8
+ans c
+
+a9
+ans d
+
+a10
+ans b
+
+a11
+ans b
+
+a12
+ans b
+
+a13
+ans b
+
+a14
+ans c
+
+a15
+ans c
+
+a16
+ans c
+
+a17
+ans b
+
+a18
+ans b 
+
+a19
+ans c 
+
+a20
+ans b
